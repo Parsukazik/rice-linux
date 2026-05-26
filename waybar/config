@@ -1,0 +1,55 @@
+{
+    "layer": "top",
+    "position": "top",
+
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+
+    "modules-center": [
+        "clock",
+        "mpris"
+    ],
+
+    "modules-right": [
+        "custom/weather",
+        "pulseaudio",
+        "network",
+        "battery",
+        "tray"
+    ],
+
+    "clock": {
+        "format": "{:%H:%M}"
+    },
+
+    "battery": {
+        "format": "{capacity}%"
+    },
+
+    "network": {
+        "format-wifi": "",
+        "format-ethernet": "󰈀"
+    },
+
+    "pulseaudio": {
+        "format": "{volume}% "
+    },
+
+    "tray": {
+        "spacing": 10
+    },
+
+    "mpris": {
+        "format": "{player_icon} {dynamic}",
+        "format-paused": " {dynamic}",
+        "dynamic-len": 30
+    },
+
+    "custom/weather": {
+        "exec": "wttrbar --location Aviatorske",
+        "interval": 1800,
+        "return-type": "json"
+    }
+}
+
